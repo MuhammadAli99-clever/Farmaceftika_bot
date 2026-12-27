@@ -1,0 +1,30 @@
+{
+  "name": "farmaceftika-miniapp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Farmaceftika — Telegram Mini App: dori ma'lumotnoma va onlayn dorixona",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "tsx scripts/local-api.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p api/tsconfig.json",
+    "build": "npm run typecheck && vite build && node scripts/setup-telegram.mjs",
+    "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}
